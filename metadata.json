@@ -1,0 +1,6 @@
+{
+  "name": "PDF Reader",
+  "description": "A fast and light-weight free PDF reader for viewing, bookmarking, and organizing your PDF documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document base centered -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,24 h32 l18,18 v42 c0,3.3 -2.7,6 -6,6 H30 c-3.3,0 -6,-2.7 -6,-6 V30 c0,-3.3 2.7,-6 6,-6 z" />
+    <!-- Folded page corner -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M62,24 L80,42 H62 Z" />
+    <!-- Styled Red PDF Ribbon / Banner -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M24,48 h56 v18 H24 Z" />
+    <!-- Accent lines inside -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M30,72 h48 v4 H30 z M30,80 h32 v4 H30 z" />
+    <!-- High contrast white lines inside the red banner to represent "PDF" abstractly -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,54 h10 v6 H30 z M44,54 h10 v6 H44 z M58,54 h10 v6 H58 z" />
+</vector>
